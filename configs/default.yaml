@@ -1,0 +1,21 @@
+# MCNN Default Configuration
+# Paper: "Single-Image Crowd Counting via Multi-Column CNN" (CVPR 2016)
+
+# Data
+data_dir: data/ShanghaiTech/part_A
+num_crops: 9       # patches per image for augmentation (paper: 9)
+gt_downsample: 4   # due to two 2x2 max pooling layers
+beta: 0.3          # geometry-adaptive kernel parameter
+
+# Training
+epochs: 200
+batch_size: 1      # variable-size images, batch_size=1
+lr: 0.00001
+momentum: 0.9
+weight_decay: 0.0005
+
+# System
+num_workers: 4
+output_dir: outputs
+gpu: 0
+eval_freq: 5
